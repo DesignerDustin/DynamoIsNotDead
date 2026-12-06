@@ -27,6 +27,6 @@ Each episode folder has a README that says which node each file goes with.
 
 ## Stuck?
 
-Comment on the video, find me on the [Dynamo forum](https://forum.dynamobim.com/) (I'm dfoth), or connect with me on [LinkedIn](https://www.linkedin.com/in/dustinfoth/).
+Comment on the video or connect with me on [LinkedIn](https://www.linkedin.com/in/dustinfoth/).
 
 If this saves you some time, star the repo.
